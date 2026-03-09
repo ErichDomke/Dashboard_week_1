@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OPS Dashboard</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="dashboard">
+      <header class="top-bar">
+        <div>
+          <p class="eyebrow">OPS DASHBOARD</p>
+          <h1>COMMAND</h1>
+          <p class="subhead">Mission Control</p>
+        </div>
+        <div class="clock-wrap">
+          <div id="clock"></div>
+          <div id="dbCounts"></div>
+        </div>
+      </header>
+
+      <section class="panel-tabs" id="panelTabs"></section>
+      <section id="panelContent"></section>
+    </main>
+
+    <dialog id="renameDialog">
+      <form method="dialog" id="renameForm" class="dialog-form">
+        <h3>Rename Category</h3>
+        <input id="renameInput" required maxlength="60" />
+        <menu>
+          <button value="cancel" type="reset">Cancel</button>
+          <button value="default" class="primary" type="submit">Save</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <dialog id="newsCategoryDialog">
+      <form method="dialog" id="newsCategoryForm" class="dialog-form">
+        <h3>Add News Category</h3>
+        <input id="newsCategoryInput" required maxlength="60" placeholder="Category name" />
+        <menu>
+          <button value="cancel" type="reset">Cancel</button>
+          <button value="default" class="primary" type="submit">Create</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <script src="app.js"></script>
+  </body>
+</html>
